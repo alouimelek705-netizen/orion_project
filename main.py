@@ -13,10 +13,6 @@ while True:
     # 1) tools local
     if "hi" in user:
         print("AI: hey!! how can i help u sir")
-    elif( "tasnim" in user):
-        print("AI: sir who give a shit about this bitch ")
-        print("maybe now she is 'tnayek m3a las3id'")
-        print("just let us do something else, can we?")
     else:
         if action in tools :
            try:
