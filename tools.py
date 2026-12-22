@@ -1,4 +1,5 @@
 import datetime
+from calculatore import calculate
 from web import search_web
 from app import open_app
 from files import open_file, find_file
@@ -34,12 +35,6 @@ def web_research(query):
 
 def get_time(_=None):
     return datetime.datetime.now().strftime("%H:%M:%S")
-
-def calculator(expression):
-    try:
-        return eval(expression)
-    except:
-        return "error"
     
 
 # ===== save ==== 
@@ -77,7 +72,7 @@ def forget_tool(key):
 
 tools = {
     "time": get_time,
-    "calc": calculator,
+    "calc": calculate,
     "save": save,
     "read": read,
     "youtube": youtube_search,

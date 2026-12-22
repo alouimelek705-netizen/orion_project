@@ -18,7 +18,7 @@ def route(user_input):
     
     if "open " in user_input:
         target = user_input[5:].strip()
-        apps = ["discord", "chrome","instagram","youtube"]
+        apps = ["discord", "chrome","instagram","youtube","github"]
         folders = ["downloads", "documents", "desktop"]
         if target in apps:
            return "open", target

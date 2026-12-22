@@ -15,7 +15,7 @@ def open_youtube(_=None):
         r"C:\Program Files\Google\Chrome\Application\chrome.exe",
         "--processStart","https://www.youtube.com/"
     ])
-    return "instagram opened"
+    return "youtube opened"
 
 
 def open_instagram(_=None):
@@ -31,6 +31,13 @@ def open_chrome(_=None):
         "--processStart"
     ])
     return "chrome opened"
+
+def open_github(_=None):
+    subprocess.Popen([
+        r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+        "--processStart" , "https://www.github.com/"
+    ])
+    return "github opened"
 
 
 def open_discord(_=None):
@@ -48,4 +55,5 @@ apps = {
     "chrome": open_chrome,
     "instagram": open_instagram,
     "youtube": open_youtube,
+    "github" : open_github,
 }

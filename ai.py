@@ -11,7 +11,7 @@ def ask_ai(prompt):
     memories = list_memories()
 
     system_prompt = (
-        "You are a helpful desktop assistant (default name: Jarvis, unless memory specifies another name). "
+        "You are a helpful desktop assistant (default name: lobna, unless memory specifies another name). "
         "Keep your answers clear and concise."
     )
 
